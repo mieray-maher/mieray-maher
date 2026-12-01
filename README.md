@@ -1,7 +1,15 @@
 <h1 align="center">Hi, I'm Mieray Maher <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/></h1>
-<h2 align="center">A Computer Science student at Ain Shams University</h2>
 <h4 align="center">Competitive programmer and Backend developer</h4>
 
+## 📌 About
+
+Computer Science student at **Ain Shams University**, interested in:
+
+- **Backend Development**: Building real projects with Express.js.
+- **Networking**: CCNA certified by Cisco Networking Academy.
+- **Cybersecurity**: Ranked in the top 30% on [TryHackMe](https://tryhackme.com/p/mieraymaher).
+
+---
 
 # 💻 Tech Stack:
 <p align="left">
