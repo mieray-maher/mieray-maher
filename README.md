@@ -5,8 +5,7 @@
 
 ## 📤 Find me on
 <p align="left">
-    <a href="mailto:mieraymaherwalaan55@gmail.com">
-      <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/gmail-icon.png" height="45"/></a> &nbsp;
+    [![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail)](mailto:mieraymaherwalaan55@gmail.com)
     <a href="https://www.linkedin.com/in/mieray-maher-2a0b11397">
       <img src="https://www.iconpacks.net/icons/1/free-linkedin-icon-130-thumb.png" height="45"/></a> &nbsp;
     <a href="https://leetcode.com/u/Mieray_Maher/">
