@@ -4,15 +4,10 @@
 
 
 ## 📤 Find me on
-<p align="left">
-    [![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail)](mailto:mieraymaherwalaan55@gmail.com)
-    <a href="https://www.linkedin.com/in/mieray-maher-2a0b11397">
-      <img src="https://www.iconpacks.net/icons/1/free-linkedin-icon-130-thumb.png" height="45"/></a> &nbsp;
-    <a href="https://leetcode.com/u/Mieray_Maher/">
-      <img src="https://leetcode.com/static/images/LeetCode_logo_rvs.png" height="45"/></a> &nbsp;
-    <a href="https://codeforces.com/profile/mieray0861">
-      <img src="https://cdn.iconscout.com/icon/free/png-256/free-code-forces-logo-icon-svg-png-download-2944796.png" height="45"/></a>
-  </p>
+[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail)](mailto:mieraymaherwalaan55@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mieray-maher-2a0b11397)
+[![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode)](https://leetcode.com/u/Mieray_Maher/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-111111?style=flat-square&logo=codeforces)](https://codeforces.com/profile/mieray0861)
 
 # 💻 Tech Stack:
 <p align="left">
