@@ -19,5 +19,7 @@ Computer Science student at **Ain Shams University**, interested in:
 #### Let's connect!
 [<img alt="Email" src="https://img.shields.io/badge/Email-%23D14836.svg?&style=for-the-badge&logo=Gmail&logoColor=white" />](mailto:mieraymaherwalaan55@gmail.com)
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://www.linkedin.com/in/mieray-maher-2a0b11397)
+<!--
 [<img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?&style=for-the-badge&logo=LeetCode&logoColor=white" />](https://leetcode.com/u/Mieray_Maher/)
 [<img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-%231F8ACB.svg?&style=for-the-badge&logo=Codeforces&logoColor=white" />](https://codeforces.com/profile/mieray0861)
+-->
