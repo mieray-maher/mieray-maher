@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mieray Maher <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/></h1>
 <h4 align="center">Competitive programmer and Backend developer</h4>
 
-## 📌 mieray@github:~$ whoami
+## 📌 `mieray@github:~$ whoami`
 
 Computer Science student at **Ain Shams University**, interested in:
 
