@@ -7,7 +7,7 @@ Computer Science student at **Ain Shams University**, interested in:
 
 - **Backend Development**: Building real projects with Express.js.
 - **Networking**: CCNA certified, with hands-on training using Cisco Packet Tracer.
-- **Cybersecurity**: Ranked in the top 30% on [TryHackMe](https://tryhackme.com/p/mieraymaher).
+- **Cybersecurity**: Ranked in the top 25% on [TryHackMe](https://tryhackme.com/p/mieraymaher).
 
 ---
 
