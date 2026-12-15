@@ -12,9 +12,7 @@ Computer Science student at **Ain Shams University**, interested in:
 ---
 
 # 💻 Tech Stack:
-<p align="left">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,html,css,js,ts,py,nodejs,express,react,mongodb,postgres,supabase&perline=6" style="height:105px;"/> &nbsp;
-</p>
+<p align="left"></p>
 <!--
 #### Let's connect!
 [<img alt="Email" src="https://img.shields.io/badge/Email-%23D14836.svg?&style=for-the-badge&logo=Gmail&logoColor=white" />](mailto:mieraymaherwalaan55@gmail.com)
