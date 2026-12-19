@@ -22,6 +22,13 @@ languages  : Arabic · English · Français
   <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,nestjs,postgres,linux,git,docker&perline=10" />
 </p>
 
+## 🎯 `mieray@github:~$ ls platforms/`
+<p align="center">
+<a href="https://tryhackme.com/p/mieray.maher"><img src="https://img.shields.io/badge/-TryHackMe-88cc14?style=for-the-badge&logo=tryhackme&logoColor=black" /></a>&nbsp;
+<a href="https://codeforces.com/profile/mieray0861"><img src="https://img.shields.io/badge/-Codeforces-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white" /></a>&nbsp;
+<a href="https://leetcode.com/u/Mieray_Maher"><img src="https://img.shields.io/badge/-LeetCode-ffa116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+</p>
+
 <!-- ## 📊 `mieray@github:~$ cat stats.txt`
 
 <p align="center">
