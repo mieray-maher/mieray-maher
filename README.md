@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/CCNA-Certified-00bceb?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/TryHackMe-Top%2020%25-212c42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/TryHackMe-Top%2015%25-212c42?style=for-the-badge&logo=tryhackme&logoColor=white" />
 </p>
 
 ## <img src="assets/info.png" width="28" height="28" align="absmiddle"> `mieray@github:~$ whoami`
